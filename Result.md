@@ -1,0 +1,20 @@
+# 診断結果
+
+{userName}のいいところは声．{userName}．,
+{userName}のいいところはまなざし．{userName}．,
+{userName}のいいところは情熱．{userName}．,
+{userName}のいいところは厳しさ．{userName}．,
+{userName}のいいところは知恵．{userName}．,
+{userName}のいいところはユニークさ．{userName}．,
+{userName}のいいところは用心深さ．{userName}．,
+{userName}のいいところは見た目．{userName}．,
+{userName}のいいところは判断力．{userName}．,
+{userName}のいいところは思いやり．{userName}．,
+{userName}のいいところは感受性．{userName}．,
+{userName}のいいところは節度．{userName}．,
+{userName}のいいところは好奇心．{userName}．,
+{userName}のいいところは気配り．{userName}．,
+{userName}のいいところはそのすべて．{userName}．,
+{userName}のいいところは自制心．{userName}．,
+{userName}のいいところは{userName}．,
+{userName}のいいところは優しさです．{userName}あなたの優しい雰囲気や立ち振る舞いに多くの人が癒されています．
